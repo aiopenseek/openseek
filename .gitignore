@@ -1,0 +1,7 @@
+# 本仓库仅公开 README 与 logo；本地资料、业务材料不纳入版本控制
+/*
+!/.gitignore
+!/README.md
+!/assets/
+/assets/*
+!/assets/logo.jpg
