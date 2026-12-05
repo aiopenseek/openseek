@@ -5,7 +5,7 @@
   <p><strong>面向内容创作、学习研究与产品开发的 AI 开源项目目录</strong></p>
   <p>
     <a href="https://github.com/aiopenseek/openseek/stargazers"><img src="https://img.shields.io/github/stars/aiopenseek/openseek?style=flat-square&logo=github&label=stars" alt="GitHub stars" /></a>
-    <img src="https://img.shields.io/badge/projects-108-blue?style=flat-square" alt="108 个已分类项目" />
+    <img src="https://img.shields.io/badge/projects-110-blue?style=flat-square" alt="110 个已分类项目" />
     <img src="https://img.shields.io/badge/articles-438-orange?style=flat-square" alt="438 篇已发布文章" />
     <img src="https://img.shields.io/badge/status-active-success?style=flat-square" alt="活跃维护中" />
     <img src="https://img.shields.io/badge/license-TBD-lightgrey?style=flat-square" alt="许可证待确定" />
@@ -33,22 +33,22 @@ AI 开源项目每天都在增加，但「看到项目」和「把它用起来�
 - **对创作者**：用同一份样例对比工具效果，留下带出处的结论。
 - **对开发者**：把通过验证的文档、脚本和工作流变成可检索的交付资产，再逐步自动化重复步骤。
 
-我们从 438 篇已发布的内容选题中整理出 **8 个主分类、108 个已分类项目条目**，并在这个仓库里公开分类口径、验证方法和工作流。项目的仓库地址、许可证与功能以各自上游仓库为准，本目录只做分类、索引与验证记录。
+我们结合已发布选题和本地调研稿件，整理出 **8 个主分类、110 个已分类项目条目**，并在这里公开分类口径、验证方法和工作流。项目的仓库地址、许可证与功能以各自上游仓库为准。
 
 ## 数据快照
 
-> 统计基准：2026-12-01。数据来源为资产索引快照（2026-11-16 / 2026-11-17）与本地文件全量扫描，两者交叉验证。
+> 项目分类更新于 2026-12-05。发文和互动数据来自 2026-11-16、2026-11-17 的平台快照，文稿与主题数据沿用 2026-12-01 的分析快照。
 
 | 指标 | 数值 | 说明 |
 | --- | ---: | --- |
 | 已发布文章 | 438 篇 | 公众号 254 + 头条号 184，两平台均已发布 |
-| 已分类项目 | 108 个 | 归入 8 个主分类，按主要用途只计一次 |
+| 已分类项目 | 110 个 | 归入 8 个主分类，按主要用途只计一次 |
 | 成稿选题目录 | 33 个 | 含 Pinky、Harness²、AutoClip、rust-anything 等 |
 | 沉淀文稿 | 224 篇 | 含待归档稿件与成稿选题目录内文稿 |
 | 主题标签 | 16 类 | 按标题关键词多标签归类，每篇取前 2 个主题 |
 | 头条累计展现 / 阅读 | 约 470 万 / 约 20 万 | 页面快照值，平均阅读 1,088 |
 
-口径说明：主题提及数为多标签口径，合计大于文章数，用于观察方向而非精确计数；互动数值取自页面快照，非精确后台数据；108 个项目中 96 条来自原索引、12 条为有成稿的补录，仓库地址与许可证仍待逐项核验。
+主题提及数采用多标签口径。互动数值取自页面快照。110 个项目中，96 条来自原索引，14 条来自本地稿件，仓库地址与许可证仍待逐项核验。
 
 这些数字记录的是「**发现过多少**」，不是「**验证过多少**」。发布量不作为收录标准，条目是否可用取决于[验证状态](#验证状态)。
 
@@ -64,7 +64,7 @@ AI 开源项目每天都在增加，但「看到项目」和「把它用起来�
 
 ## 核心特性
 
-- **需求驱动的分类**：8 个主分类覆盖 108 个项目条目，从 Agent、编码到图像视频与垂直应用。
+- **需求驱动的分类**：8 个主分类覆盖 110 个项目条目，从 Agent、编码到图像视频与垂直应用。
 - **同一样例对比**：用同一输入比较不同工具的输出、耗时与失败方式，结论可以复现。
 - **证据化状态**：每个条目标记`待验证`、`已试跑`或`已应用`，避免把「看过」当成「用过」。
 - **可回写的资产**：验证结果写回交付记录，下一次检索能直接找到采用过的来源和步骤。
@@ -77,11 +77,11 @@ AI 开源项目每天都在增加，但「看到项目」和「把它用起来�
 | Agent 运行与自动化 | 18 | 任务编排、长任务恢复、浏览器与设备操作 | [CrewAI](https://github.com/crewAIInc/crewAI) |
 | 图像、视频与设计 | 18 | 产品演示、长视频切片、设计与内容生产 | [ComfyUI](https://github.com/Comfy-Org/ComfyUI) |
 | 搜索、数据与知识记忆 | 16 | 采集、索引、检索、知识库和长期记忆 | [Firecrawl](https://github.com/firecrawl/firecrawl) |
-| 编码与开发工程 | 14 | 代码理解、编码辅助、计划评审与设计转代码 | [OpenCode](https://github.com/anomalyco/opencode) |
+| 编码与开发工程 | 15 | 代码理解、编码辅助、计划评审与设计转代码 | [OpenCode](https://github.com/anomalyco/opencode) |
 | 安全、运维与可观测性 | 13 | 权限隔离、日志审计、运行诊断 | [Netdata](https://github.com/netdata/netdata) |
 | 模型服务、网关与降本 | 12 | CLI 统一接入、模型路由、会话保持、用量观测 | [LiteLLM](https://github.com/BerriAI/litellm) |
 | 办公与垂直应用 | 11 | 办公文档、低代码和行业应用 | [ToolJet](https://github.com/ToolJet/ToolJet) |
-| 技能、模板与扩展 | 6 | 技能注册、版本管理和复用 | [Anthropic Skills](https://github.com/anthropics/skills) |
+| 技能、模板与扩展 | 7 | 技能注册、版本管理和复用 | [Anthropic Skills](https://github.com/anthropics/skills) |
 
 统计口径：每个项目按主要用途只计一次；跨平台发文、同题稿件及版本不另计。原索引 125 条中，96 条纳入项目统计，10 条为教程、课程、案例或商务选题，19 条项目身份、开源属性或主用途待确认。
 
